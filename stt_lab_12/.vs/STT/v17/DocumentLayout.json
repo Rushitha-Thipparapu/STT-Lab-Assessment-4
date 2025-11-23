@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\manda\\OneDrive\\Desktop\\stt\\STT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{67B37356-A4F1-4661-92D8-7B9CC89041E6}|STT\\STT.csproj|c:\\users\\manda\\onedrive\\desktop\\stt\\stt\\stt\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67B37356-A4F1-4661-92D8-7B9CC89041E6}|STT\\STT.csproj|solutionrelative:stt\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B37356-A4F1-4661-92D8-7B9CC89041E6}|STT\\STT.csproj|c:\\users\\manda\\onedrive\\desktop\\stt\\stt\\stt\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67B37356-A4F1-4661-92D8-7B9CC89041E6}|STT\\STT.csproj|solutionrelative:stt\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{67B37356-A4F1-4661-92D8-7B9CC89041E6}|STT\\STT.csproj|c:\\users\\manda\\onedrive\\desktop\\stt\\stt\\stt\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{67B37356-A4F1-4661-92D8-7B9CC89041E6}|STT\\STT.csproj|solutionrelative:stt\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\manda\\OneDrive\\Desktop\\stt\\STT\\STT\\Form1.cs",
+              "RelativeDocumentMoniker": "STT\\Form1.cs",
+              "ToolTip": "C:\\Users\\manda\\OneDrive\\Desktop\\stt\\STT\\STT\\Form1.cs",
+              "RelativeToolTip": "STT\\Form1.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAArwEIAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T18:37:32.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\manda\\OneDrive\\Desktop\\stt\\STT\\STT\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "STT\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\manda\\OneDrive\\Desktop\\stt\\STT\\STT\\Form1.Designer.cs",
+              "RelativeToolTip": "STT\\Form1.Designer.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAArwGkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T19:20:43.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\manda\\OneDrive\\Desktop\\stt\\STT\\STT\\Form1.cs",
+              "RelativeDocumentMoniker": "STT\\Form1.cs",
+              "ToolTip": "C:\\Users\\manda\\OneDrive\\Desktop\\stt\\STT\\STT\\Form1.cs [Design]",
+              "RelativeToolTip": "STT\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T18:32:29.18Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

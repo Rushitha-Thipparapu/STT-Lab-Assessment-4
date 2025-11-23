@@ -1,0 +1,17 @@
+C:\Users\thipp\OneDrive\Desktop\stt_lab_11\Task_2\obj\Debug\net9.0-windows\EventPlayground.ColorEventArgs.resources
+C:\Users\thipp\OneDrive\Desktop\stt_lab_11\Task_2\obj\Debug\net9.0-windows\Task_2.csproj.GenerateResource.cache
+C:\Users\thipp\OneDrive\Desktop\stt_lab_11\Task_2\obj\Debug\net9.0-windows\Task_2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\thipp\OneDrive\Desktop\stt_lab_11\Task_2\obj\Debug\net9.0-windows\Task_2.AssemblyInfoInputs.cache
+C:\Users\thipp\OneDrive\Desktop\stt_lab_11\Task_2\obj\Debug\net9.0-windows\Task_2.AssemblyInfo.cs
+C:\Users\thipp\OneDrive\Desktop\stt_lab_11\Task_2\obj\Debug\net9.0-windows\Task_2.csproj.CoreCompileInputs.cache
+C:\Users\thipp\OneDrive\Desktop\stt_lab_11\Task_2\obj\Debug\net9.0-windows\Task_2.sourcelink.json
+C:\Users\thipp\OneDrive\Desktop\stt_lab_11\Task_2\bin\Debug\net9.0-windows\Task_2.exe
+C:\Users\thipp\OneDrive\Desktop\stt_lab_11\Task_2\bin\Debug\net9.0-windows\Task_2.deps.json
+C:\Users\thipp\OneDrive\Desktop\stt_lab_11\Task_2\bin\Debug\net9.0-windows\Task_2.runtimeconfig.json
+C:\Users\thipp\OneDrive\Desktop\stt_lab_11\Task_2\bin\Debug\net9.0-windows\Task_2.dll
+C:\Users\thipp\OneDrive\Desktop\stt_lab_11\Task_2\bin\Debug\net9.0-windows\Task_2.pdb
+C:\Users\thipp\OneDrive\Desktop\stt_lab_11\Task_2\obj\Debug\net9.0-windows\Task_2.dll
+C:\Users\thipp\OneDrive\Desktop\stt_lab_11\Task_2\obj\Debug\net9.0-windows\refint\Task_2.dll
+C:\Users\thipp\OneDrive\Desktop\stt_lab_11\Task_2\obj\Debug\net9.0-windows\Task_2.pdb
+C:\Users\thipp\OneDrive\Desktop\stt_lab_11\Task_2\obj\Debug\net9.0-windows\Task_2.genruntimeconfig.cache
+C:\Users\thipp\OneDrive\Desktop\stt_lab_11\Task_2\obj\Debug\net9.0-windows\ref\Task_2.dll

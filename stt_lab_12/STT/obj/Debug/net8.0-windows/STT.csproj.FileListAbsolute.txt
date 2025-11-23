@@ -1,0 +1,16 @@
+C:\Users\manda\OneDrive\Desktop\stt\STT\STT\bin\Debug\net8.0-windows\STT.exe
+C:\Users\manda\OneDrive\Desktop\stt\STT\STT\bin\Debug\net8.0-windows\STT.deps.json
+C:\Users\manda\OneDrive\Desktop\stt\STT\STT\bin\Debug\net8.0-windows\STT.runtimeconfig.json
+C:\Users\manda\OneDrive\Desktop\stt\STT\STT\bin\Debug\net8.0-windows\STT.dll
+C:\Users\manda\OneDrive\Desktop\stt\STT\STT\bin\Debug\net8.0-windows\STT.pdb
+C:\Users\manda\OneDrive\Desktop\stt\STT\STT\obj\Debug\net8.0-windows\STT.Form1.resources
+C:\Users\manda\OneDrive\Desktop\stt\STT\STT\obj\Debug\net8.0-windows\STT.csproj.GenerateResource.cache
+C:\Users\manda\OneDrive\Desktop\stt\STT\STT\obj\Debug\net8.0-windows\STT.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\manda\OneDrive\Desktop\stt\STT\STT\obj\Debug\net8.0-windows\STT.AssemblyInfoInputs.cache
+C:\Users\manda\OneDrive\Desktop\stt\STT\STT\obj\Debug\net8.0-windows\STT.AssemblyInfo.cs
+C:\Users\manda\OneDrive\Desktop\stt\STT\STT\obj\Debug\net8.0-windows\STT.csproj.CoreCompileInputs.cache
+C:\Users\manda\OneDrive\Desktop\stt\STT\STT\obj\Debug\net8.0-windows\STT.dll
+C:\Users\manda\OneDrive\Desktop\stt\STT\STT\obj\Debug\net8.0-windows\refint\STT.dll
+C:\Users\manda\OneDrive\Desktop\stt\STT\STT\obj\Debug\net8.0-windows\STT.pdb
+C:\Users\manda\OneDrive\Desktop\stt\STT\STT\obj\Debug\net8.0-windows\STT.genruntimeconfig.cache
+C:\Users\manda\OneDrive\Desktop\stt\STT\STT\obj\Debug\net8.0-windows\ref\STT.dll
